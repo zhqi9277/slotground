@@ -1,0 +1,58 @@
+{
+  "status": "post hoc sensitivity only",
+  "dev_n": 1352,
+  "dev_correct": {
+    "first": 1007,
+    "reader": 1007,
+    "nearest_reader": 1007,
+    "scoped_user": 984,
+    "nearest_scoped_user": 980,
+    "selective": 992,
+    "nearest_selective": 992,
+    "user_name": 1008,
+    "nearest_user_name": 1008,
+    "user_link": 1009,
+    "nearest_user_link": 1009,
+    "user_train": 1008,
+    "nearest_user_train": 1008,
+    "user_attr": 1007,
+    "nearest_user_attr": 1008,
+    "user_attr_train": 1008,
+    "nearest_user_attr_train": 1009,
+    "scoped_name": 990,
+    "nearest_scoped_name": 986,
+    "scoped_link": 992,
+    "nearest_scoped_link": 988,
+    "scoped_train": 986,
+    "nearest_scoped_train": 982,
+    "scoped_attr": 987,
+    "nearest_scoped_attr": 983,
+    "scoped_attr_train": 989,
+    "nearest_scoped_attr_train": 985
+  },
+  "choice": "user_link",
+  "unique": {
+    "n": 870,
+    "learned": 699,
+    "original": 691,
+    "alternative": 691
+  },
+  "tie": {
+    "n": 432,
+    "learned": 293,
+    "original": 270,
+    "alternative": 280
+  },
+  "test_contrast": {
+    "delta_pp": 1.6129032258064515,
+    "ci95_pp": [
+      0.3086360261572289,
+      2.919203387997256
+    ],
+    "p": 0.021397860213978603,
+    "n": 1302,
+    "sources": 860,
+    "wins": 47,
+    "losses": 26
+  }
+}

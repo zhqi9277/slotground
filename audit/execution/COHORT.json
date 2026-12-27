@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-24T11:12:31.550574+00:00",
+  "info": {
+    "raw_n": 1376,
+    "n": 1370,
+    "raw_selected_dialogues": 887,
+    "selected_dialogues": 883,
+    "dropped": {
+      "PMUL1978.json": "dev overlap",
+      "PMUL3171.json": "within test",
+      "PMUL3596.json": "dev overlap",
+      "PMUL3946.json": "within test"
+    },
+    "domains": {
+      "train": 416,
+      "attraction": 345,
+      "hotel": 295,
+      "restaurant": 314
+    }
+  },
+  "dev_test_overlap": {
+    "ids": 0,
+    "normalized_text": 0,
+    "normalized_model_inputs": 0
+  },
+  "amendment": "8774222616366228bf62f4c3d45ecf2475f7a28c29b18bfe04cab98c645ebdda",
+  "frozen": "5ab61853ec2aba64a1273e9dd1c8a1f700d2caaf44cdb44c97ff3022acbfc0f0",
+  "inputs": "5e8ba236b4b1477cf31651e75a7244ab342b9d12e7c28d5966d7d48d06da648a",
+  "labels": "6dcf805b3f5abc2819bc84341538d60cd96148bd814c0c3f87d2cd1eff2cc68b"
+}

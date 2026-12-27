@@ -1,0 +1,574 @@
+{
+  "calls": 1824,
+  "cohort": "Official SGD Test cached replay, exploratory",
+  "counts": {
+    "both_stages_on_same_call": 23,
+    "case_only_extra_matches": 1,
+    "exact_string_gains": 53,
+    "matched_pair_delta": 54,
+    "normalization_calls": 60,
+    "revised": 496,
+    "scored_fields": 5559,
+    "selection_calls": 285,
+    "unchanged": 5063
+  },
+  "examples": {
+    "contact_name": {
+      "decision": "Keith",
+      "evidence_turns": {
+        "julie": [
+          15,
+          16
+        ],
+        "keith": [
+          17,
+          18
+        ],
+        "omit": []
+      },
+      "feature_records": [
+        {
+          "state": "julie",
+          "vector": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8235294117647058
+          ]
+        },
+        {
+          "state": "julie",
+          "vector": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8823529411764706
+          ]
+        },
+        {
+          "state": "keith",
+          "vector": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9411764705882353
+          ]
+        },
+        {
+          "state": "keith",
+          "vector": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "state": "omit",
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "gain": 0.47263937332518247,
+      "label": "Keith",
+      "reference": "omit",
+      "scores": {
+        "julie": 0.4966726855643623,
+        "keith": 0.5344320397037565,
+        "omit": 0.06179266637857405
+      },
+      "task_id": "sgd:test:25_00077:19:0"
+    },
+    "device": {
+      "decision": "Living room",
+      "evidence_turns": {
+        "kitchen": [
+          12
+        ],
+        "living room": [
+          10
+        ],
+        "omit": [],
+        "patio": [
+          14
+        ]
+      },
+      "feature_records": [
+        {
+          "state": "living room",
+          "vector": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6923076923076923
+          ]
+        },
+        {
+          "state": "kitchen",
+          "vector": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8461538461538461
+          ]
+        },
+        {
+          "state": "patio",
+          "vector": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "state": "living room",
+          "vector": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "state": "omit",
+          "vector": [
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.791759469228055,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "gain": 0.253142002113878,
+      "label": "Patio",
+      "reference": "living room",
+      "scores": {
+        "kitchen": 0.026248499585861902,
+        "living room": 0.4807666729957473,
+        "omit": 0.7339086751096253,
+        "patio": 0.031806814854106906
+      },
+      "task_id": "sgd:test:32_00057:15:0"
+    }
+  },
+  "history_turns": {
+    "above_ten": 930,
+    "min_median_p95_max": [
+      2.0,
+      12.0,
+      28.0,
+      38.0
+    ],
+    "retrieved_min_median_p95_max": [
+      2.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "shortened": 930
+  },
+  "margin": 0.3,
+  "outcomes": {
+    "add": {
+      "corrected": 29,
+      "still_wrong": 8
+    },
+    "normalize": {
+      "corrected": 54,
+      "still_wrong": 6
+    },
+    "remove_default": {
+      "corrected": 366,
+      "new_error": 53,
+      "still_wrong": 40
+    },
+    "replace": {}
+  },
+  "selective_fill_s_normalization": true,
+  "strata": {
+    "all": {
+      "F1": {
+        "full_history_reader": 90.72633841548337,
+        "retrieved_reader": 89.24398670286841,
+        "same_candidates_fill_s_with_selective_defaults": 91.65896512113638,
+        "slotground": 90.94855193539422
+      },
+      "calls": 1824,
+      "dialogues": 1501,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            -0.5328126741217375,
+            0.9994339194999184
+          ],
+          "delta_pp": 0.22221351991088842
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            1.2413034592058168,
+            2.199442971649594
+          ],
+          "delta_pp": 1.7045652325257588
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            -0.9495827794789025,
+            -0.4776907817133681
+          ],
+          "delta_pp": -0.7104131857421332
+        }
+      }
+    },
+    "lag1": {
+      "F1": {
+        "full_history_reader": 90.16466348770884,
+        "retrieved_reader": 88.74735994077557,
+        "same_candidates_fill_s_with_selective_defaults": 90.97687634724677,
+        "slotground": 90.071254381954
+      },
+      "calls": 1458,
+      "dialogues": 1276,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            -0.926536888187345,
+            0.7419454961489882
+          ],
+          "delta_pp": -0.09340910575478474
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            0.8660193227266398,
+            1.8323161247374926
+          ],
+          "delta_pp": 1.3238944411783915
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            -1.1888076979705962,
+            -0.6481876465260072
+          ],
+          "delta_pp": -0.9056219652927473
+        }
+      }
+    },
+    "lag2": {
+      "F1": {
+        "full_history_reader": 94.4490358126722,
+        "retrieved_reader": 93.91184573002758,
+        "same_candidates_fill_s_with_selective_defaults": 96.28099173553721,
+        "slotground": 96.43250688705237
+      },
+      "calls": 242,
+      "dialogues": 240,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            0.0823045267489712,
+            3.9419087136929463
+          ],
+          "delta_pp": 1.9834710743801653
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            1.2396694214876034,
+            3.950617283950617
+          ],
+          "delta_pp": 2.520661157024793
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            -0.3596127247579529,
+            0.743801652892562
+          ],
+          "delta_pp": 0.15151515151515146
+        }
+      }
+    },
+    "lag3": {
+      "F1": {
+        "full_history_reader": 90.0652841781874,
+        "retrieved_reader": 85.97350230414747,
+        "same_candidates_fill_s_with_selective_defaults": 90.65860215053765,
+        "slotground": 90.56131592421916
+      },
+      "calls": 124,
+      "dialogues": 116,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            -3.07395769961101,
+            4.383805636731479
+          ],
+          "delta_pp": 0.49603174603174593
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            1.8032786885245902,
+            8.030886659673046
+          ],
+          "delta_pp": 4.587813620071684
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            -0.7936507936507934,
+            0.582437275985663
+          ],
+          "delta_pp": -0.0972862263184844
+        }
+      }
+    },
+    "seen": {
+      "F1": {
+        "full_history_reader": 98.2375478927203,
+        "retrieved_reader": 96.96040868454658,
+        "same_candidates_fill_s_with_selective_defaults": 97.11366538952743,
+        "slotground": 97.11366538952743
+      },
+      "calls": 261,
+      "dialogues": 259,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            -2.2988505747126435,
+            0.02544529262086516
+          ],
+          "delta_pp": -1.123882503192848
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            0.0,
+            0.46332046332046334
+          ],
+          "delta_pp": 0.1532567049808429
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "delta_pp": 0.0
+        }
+      }
+    },
+    "unseen": {
+      "F1": {
+        "full_history_reader": 89.47206735114608,
+        "retrieved_reader": 87.95544790746321,
+        "same_candidates_fill_s_with_selective_defaults": 90.74810346403453,
+        "slotground": 89.91906082117222
+      },
+      "calls": 1563,
+      "dialogues": 1359,
+      "paired": {
+        "full_history_reader": {
+          "ci95_pp": [
+            -0.3945006490962735,
+            1.2978089999998694
+          ],
+          "delta_pp": 0.4469934700260998
+        },
+        "retrieved_reader": {
+          "ci95_pp": [
+            1.4405496658276467,
+            2.5171213362889135
+          ],
+          "delta_pp": 1.963612913708883
+        },
+        "same_candidates_fill_s_with_selective_defaults": {
+          "ci95_pp": [
+            -1.1049626784307376,
+            -0.5537277335371835
+          ],
+          "delta_pp": -0.8290426428622205
+        }
+      }
+    }
+  },
+  "support_lag_distribution": {
+    "1": 1458,
+    "2": 242,
+    "3": 81,
+    "4": 28,
+    "5": 4,
+    "6": 6,
+    "8": 3,
+    "10": 1,
+    "12": 1
+  }
+}

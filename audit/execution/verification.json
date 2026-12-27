@@ -1,0 +1,1232 @@
+{
+  "checks": {
+    "probes": 8561,
+    "evaluated": 56170
+  },
+  "wins_ties_losses": [
+    42,
+    1249,
+    11
+  ],
+  "by_domain": {
+    "train": [
+      5,
+      394,
+      0
+    ],
+    "attraction": [
+      9,
+      314,
+      3
+    ],
+    "hotel": [
+      22,
+      253,
+      3
+    ],
+    "restaurant": [
+      6,
+      288,
+      5
+    ]
+  },
+  "exact_signflip_p": 3.021347216147774e-05,
+  "changed_outcomes": [
+    {
+      "task_id": "PMUL0320.json:restaurant:10",
+      "domain": "restaurant",
+      "win": false,
+      "gold": {
+        "area": "centre",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "area": "centre",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "centre",
+        "food": "italian",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 21,
+      "rows_vote": 21,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "PMUL1755.json:hotel:10",
+      "domain": "hotel",
+      "win": false,
+      "gold": {
+        "internet": "yes",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "archway house",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "rows_gold": 21,
+      "rows_vote": 21,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL0071.json:restaurant:8",
+      "domain": "restaurant",
+      "win": false,
+      "gold": {
+        "area": "centre",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "area": "centre",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "centre",
+        "name": "yippee noodle bar",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 21,
+      "rows_vote": 21,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2120.json:hotel:8",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "finches bed and breakfast"
+      },
+      "vote": {
+        "parking": "yes",
+        "type": "hotel"
+      },
+      "learned": {
+        "name": "finches bed and breakfast",
+        "parking": "yes"
+      },
+      "rows_gold": 1,
+      "rows_vote": 8,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "SNG01884.json:hotel:2",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "east",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "rows_gold": 5,
+      "rows_vote": 3,
+      "rows_learned": 5
+    },
+    {
+      "task_id": "PMUL1920.json:hotel:10",
+      "domain": "hotel",
+      "win": false,
+      "gold": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "area": "centre",
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "type": "guesthouse"
+      },
+      "rows_gold": 12,
+      "rows_vote": 12,
+      "rows_learned": 0
+    },
+    {
+      "task_id": "PMUL1763.json:hotel:6",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "alexander bed and breakfast",
+        "parking": "yes",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "parking": "yes",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "name": "alexander bed and breakfast",
+        "parking": "yes",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "rows_gold": 1,
+      "rows_vote": 16,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL0006.json:hotel:10",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "south",
+        "internet": "yes",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "area": "south",
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "expensive",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "south",
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "PMUL1623.json:hotel:12",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "pricerange": "moderate",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "east",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 3,
+      "rows_vote": 3,
+      "rows_learned": 3
+    },
+    {
+      "task_id": "PMUL2006.json:attraction:10",
+      "domain": "attraction",
+      "win": false,
+      "gold": {
+        "area": "north",
+        "name": "milton country park"
+      },
+      "vote": {
+        "area": "north",
+        "name": "milton country park",
+        "type": "park"
+      },
+      "learned": {
+        "area": "north"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "PMUL1812.json:hotel:14",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "internet": "yes",
+        "name": "allenbell",
+        "pricerange": "cheap",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "internet": "yes",
+        "pricerange": "cheap",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "allenbell",
+        "pricerange": "cheap",
+        "type": "guesthouse"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2294.json:hotel:6",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "internet": "yes",
+        "name": "express by holiday inn cambridge",
+        "parking": "yes",
+        "pricerange": "expensive"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "expensive",
+        "type": "hotel"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "express by holiday inn cambridge",
+        "parking": "yes",
+        "pricerange": "expensive",
+        "type": "hotel"
+      },
+      "rows_gold": 1,
+      "rows_vote": 5,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL1182.json:attraction:4",
+      "domain": "attraction",
+      "win": false,
+      "gold": {
+        "area": "centre",
+        "name": "the cambridge corn exchange",
+        "type": "theatre"
+      },
+      "vote": {
+        "area": "centre",
+        "name": "the cambridge corn exchange",
+        "type": "theatre"
+      },
+      "learned": {
+        "area": "centre",
+        "type": "theatre"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "PMUL4567.json:hotel:14",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "north",
+        "internet": "yes",
+        "name": "archway house",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "archway house",
+        "parking": "yes",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 1,
+      "rows_vote": 14,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL0089.json:hotel:12",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "parking": "yes",
+        "pricerange": "cheap"
+      },
+      "vote": {
+        "parking": "yes",
+        "pricerange": "cheap",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "centre",
+        "parking": "yes",
+        "pricerange": "cheap"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "MUL2320.json:restaurant:6",
+      "domain": "restaurant",
+      "win": false,
+      "gold": {
+        "food": "french",
+        "name": "cote",
+        "pricerange": "expensive"
+      },
+      "vote": {
+        "area": "centre",
+        "food": "french",
+        "name": "cote",
+        "pricerange": "expensive"
+      },
+      "learned": {
+        "food": "french",
+        "pricerange": "expensive"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "PMUL4946.json:restaurant:8",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "food": "modern european",
+        "name": "the river bar steakhouse and grill",
+        "pricerange": "cheap"
+      },
+      "vote": {},
+      "learned": {
+        "name": "the river bar steakhouse and grill"
+      },
+      "rows_gold": 1,
+      "rows_vote": 110,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2119.json:hotel:4",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "east",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "rows_gold": 5,
+      "rows_vote": 3,
+      "rows_learned": 5
+    },
+    {
+      "task_id": "PMUL1118.json:attraction:8",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "name": "byard art",
+        "type": "museum"
+      },
+      "vote": {},
+      "learned": {
+        "name": "byard art"
+      },
+      "rows_gold": 1,
+      "rows_vote": 79,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL0992.json:restaurant:4",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "name": "yippee noodle bar",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "area": "centre",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "centre",
+        "name": "yippee noodle bar",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 1,
+      "rows_vote": 21,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL4259.json:train:14",
+      "domain": "train",
+      "win": true,
+      "gold": {
+        "arriveby": "10:45",
+        "day": "friday",
+        "departure": "cambridge",
+        "destination": "london liverpool street"
+      },
+      "vote": {
+        "arriveby": "10:45",
+        "day": "friday",
+        "destination": "london liverpool street",
+        "leaveat": "09:27"
+      },
+      "learned": {
+        "arriveby": "10:45",
+        "day": "friday",
+        "destination": "london liverpool street"
+      },
+      "rows_gold": 3,
+      "rows_vote": 1,
+      "rows_learned": 3
+    },
+    {
+      "task_id": "PMUL3066.json:hotel:2",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "parking": "yes",
+        "pricerange": "moderate",
+        "stars": "3"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "3",
+        "type": "hotel"
+      },
+      "learned": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "stars": "3"
+      },
+      "rows_gold": 3,
+      "rows_vote": 2,
+      "rows_learned": 3
+    },
+    {
+      "task_id": "MUL2139.json:hotel:4",
+      "domain": "hotel",
+      "win": false,
+      "gold": {
+        "area": "north",
+        "pricerange": "moderate",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "area": "north",
+        "pricerange": "moderate",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "area": "north",
+        "pricerange": "expensive",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "rows_gold": 7,
+      "rows_vote": 7,
+      "rows_learned": 0
+    },
+    {
+      "task_id": "PMUL1521.json:hotel:12",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "hobsons house"
+      },
+      "vote": {
+        "type": "hotel"
+      },
+      "learned": {
+        "name": "hobsons house"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2386.json:restaurant:4",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "food": "italian",
+        "name": "zizzi cambridge"
+      },
+      "vote": {
+        "area": "centre",
+        "food": "italian"
+      },
+      "learned": {
+        "area": "centre",
+        "food": "italian",
+        "name": "zizzi cambridge"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL3162.json:restaurant:4",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "area": "west",
+        "food": "british"
+      },
+      "vote": {
+        "area": "west",
+        "food": "british",
+        "name": "saint johns chop house",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "west",
+        "food": "british"
+      },
+      "rows_gold": 3,
+      "rows_vote": 1,
+      "rows_learned": 3
+    },
+    {
+      "task_id": "MUL2358.json:restaurant:10",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "name": "dojo noodle bar",
+        "pricerange": "cheap"
+      },
+      "vote": {
+        "area": "centre",
+        "pricerange": "cheap"
+      },
+      "learned": {
+        "area": "centre",
+        "name": "dojo noodle bar",
+        "pricerange": "cheap"
+      },
+      "rows_gold": 1,
+      "rows_vote": 15,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL0947.json:attraction:16",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "type": "museum"
+      },
+      "vote": {
+        "area": "centre",
+        "name": "broughton house gallery",
+        "type": "museum"
+      },
+      "learned": {
+        "area": "centre",
+        "type": "museum"
+      },
+      "rows_gold": 11,
+      "rows_vote": 1,
+      "rows_learned": 11
+    },
+    {
+      "task_id": "PMUL1854.json:hotel:2",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "carolina bed and breakfast"
+      },
+      "vote": {
+        "type": "hotel"
+      },
+      "learned": {
+        "name": "carolina bed and breakfast"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL1811.json:train:16",
+      "domain": "train",
+      "win": true,
+      "gold": {
+        "day": "thursday",
+        "departure": "cambridge",
+        "destination": "stansted airport",
+        "leaveat": "14:45"
+      },
+      "vote": {
+        "day": "thursday",
+        "destination": "cambridge",
+        "leaveat": "14:45"
+      },
+      "learned": {
+        "day": "thursday",
+        "departure": "cambridge",
+        "destination": "stansted airport",
+        "leaveat": "14:45"
+      },
+      "rows_gold": 9,
+      "rows_vote": 98,
+      "rows_learned": 9
+    },
+    {
+      "task_id": "MUL1091.json:attraction:12",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "type": "theatre"
+      },
+      "vote": {
+        "area": "centre",
+        "name": "mumford theatre",
+        "type": "theatre"
+      },
+      "learned": {
+        "area": "centre",
+        "type": "theatre"
+      },
+      "rows_gold": 4,
+      "rows_vote": 1,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "MUL2086.json:train:6",
+      "domain": "train",
+      "win": true,
+      "gold": {
+        "day": "monday",
+        "departure": "cambridge",
+        "destination": "broxbourne",
+        "leaveat": "21:15"
+      },
+      "vote": {
+        "day": "monday",
+        "destination": "cambridge",
+        "leaveat": "21:15"
+      },
+      "learned": {
+        "day": "monday",
+        "departure": "cambridge",
+        "destination": "broxbourne",
+        "leaveat": "21:15"
+      },
+      "rows_gold": 2,
+      "rows_vote": 32,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "PMUL4515.json:attraction:6",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "name": "abbey pool and astroturf pitch"
+      },
+      "vote": {
+        "area": "east",
+        "type": "park"
+      },
+      "learned": {
+        "area": "east",
+        "name": "abbey pool and astroturf pitch"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL4515.json:hotel:16",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "internet": "yes",
+        "name": "alexander bed and breakfast",
+        "pricerange": "cheap",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "area": "east",
+        "internet": "yes",
+        "pricerange": "cheap",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "alexander bed and breakfast",
+        "pricerange": "cheap",
+        "stars": "4",
+        "type": "guesthouse"
+      },
+      "rows_gold": 1,
+      "rows_vote": 3,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "SNG0994.json:hotel:8",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "internet": "yes",
+        "name": "archway house",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "archway house",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "rows_gold": 1,
+      "rows_vote": 19,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2657.json:attraction:6",
+      "domain": "attraction",
+      "win": false,
+      "gold": {
+        "name": "ballare"
+      },
+      "vote": {
+        "name": "ballare"
+      },
+      "learned": {
+        "area": "north"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "MUL1712.json:train:2",
+      "domain": "train",
+      "win": true,
+      "gold": {
+        "arriveby": "21:45",
+        "day": "saturday",
+        "departure": "london kings cross",
+        "destination": "cambridge"
+      },
+      "vote": {
+        "arriveby": "21:45",
+        "day": "saturday"
+      },
+      "learned": {
+        "arriveby": "21:45",
+        "day": "saturday",
+        "departure": "london kings cross"
+      },
+      "rows_gold": 8,
+      "rows_vote": 336,
+      "rows_learned": 8
+    },
+    {
+      "task_id": "PMUL2848.json:hotel:8",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "internet": "yes",
+        "name": "arbury lodge guesthouse",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "arbury lodge guesthouse",
+        "parking": "yes",
+        "type": "guesthouse"
+      },
+      "rows_gold": 1,
+      "rows_vote": 21,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2432.json:attraction:8",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "type": "boat"
+      },
+      "vote": {
+        "area": "centre",
+        "name": "the cambridge punter",
+        "type": "boat"
+      },
+      "learned": {
+        "area": "centre",
+        "type": "boat"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "MUL1799.json:attraction:10",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "south",
+        "type": "park"
+      },
+      "vote": {
+        "area": "south",
+        "name": "wandlebury country park",
+        "type": "park"
+      },
+      "learned": {
+        "area": "south",
+        "type": "park"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "MUL0654.json:hotel:12",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "parking": "yes",
+        "pricerange": "cheap"
+      },
+      "vote": {
+        "parking": "yes",
+        "pricerange": "cheap",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "centre",
+        "parking": "yes",
+        "pricerange": "cheap"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "MUL1650.json:restaurant:6",
+      "domain": "restaurant",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "food": "chinese",
+        "name": "jinling noodle bar"
+      },
+      "vote": {
+        "area": "centre",
+        "food": "chinese"
+      },
+      "learned": {
+        "area": "centre",
+        "food": "chinese",
+        "name": "jinling noodle bar"
+      },
+      "rows_gold": 1,
+      "rows_vote": 10,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL3506.json:hotel:6",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "warkworth house"
+      },
+      "vote": {
+        "type": "hotel"
+      },
+      "learned": {
+        "name": "warkworth house"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2415.json:attraction:4",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "name": "funky fun house",
+        "type": "entertainment"
+      },
+      "vote": {
+        "area": "centre"
+      },
+      "learned": {
+        "name": "funky fun house"
+      },
+      "rows_gold": 1,
+      "rows_vote": 44,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL0076.json:hotel:16",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "centre",
+        "internet": "yes",
+        "name": "gonville hotel",
+        "parking": "yes",
+        "stars": "3",
+        "type": "hotel"
+      },
+      "vote": {
+        "area": "centre",
+        "internet": "yes",
+        "parking": "yes",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "centre",
+        "internet": "yes",
+        "name": "gonville hotel",
+        "parking": "yes",
+        "type": "hotel"
+      },
+      "rows_gold": 1,
+      "rows_vote": 2,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL2197.json:hotel:14",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "area": "north",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4",
+        "type": "hotel"
+      },
+      "learned": {
+        "area": "north",
+        "internet": "yes",
+        "parking": "yes",
+        "stars": "4"
+      },
+      "rows_gold": 7,
+      "rows_vote": 3,
+      "rows_learned": 7
+    },
+    {
+      "task_id": "MUL1273.json:restaurant:6",
+      "domain": "restaurant",
+      "win": false,
+      "gold": {
+        "area": "centre",
+        "food": "modern european",
+        "name": "riverside brasserie"
+      },
+      "vote": {
+        "area": "centre",
+        "food": "modern european",
+        "name": "riverside brasserie",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "centre",
+        "food": "modern european"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "MUL1475.json:train:12",
+      "domain": "train",
+      "win": true,
+      "gold": {
+        "arriveby": "10:45",
+        "day": "thursday",
+        "departure": "cambridge",
+        "destination": "norwich"
+      },
+      "vote": {
+        "arriveby": "10:45",
+        "day": "thursday"
+      },
+      "learned": {
+        "arriveby": "10:45",
+        "day": "thursday",
+        "destination": "norwich"
+      },
+      "rows_gold": 4,
+      "rows_vote": 108,
+      "rows_learned": 4
+    },
+    {
+      "task_id": "SNG0866.json:hotel:6",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "internet": "yes",
+        "name": "acorn guest house",
+        "parking": "yes",
+        "pricerange": "moderate",
+        "stars": "4"
+      },
+      "vote": {
+        "internet": "yes",
+        "parking": "yes",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "internet": "yes",
+        "name": "acorn guest house",
+        "parking": "yes",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 1,
+      "rows_vote": 14,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "PMUL4930.json:hotel:10",
+      "domain": "hotel",
+      "win": true,
+      "gold": {
+        "name": "ashley hotel",
+        "stars": "2",
+        "type": "hotel"
+      },
+      "vote": {
+        "type": "hotel"
+      },
+      "learned": {
+        "name": "ashley hotel",
+        "type": "hotel"
+      },
+      "rows_gold": 1,
+      "rows_vote": 9,
+      "rows_learned": 1
+    },
+    {
+      "task_id": "MUL1418.json:restaurant:10",
+      "domain": "restaurant",
+      "win": false,
+      "gold": {
+        "area": "west",
+        "name": "prezzo",
+        "pricerange": "moderate"
+      },
+      "vote": {
+        "area": "west",
+        "food": "italian",
+        "name": "prezzo",
+        "pricerange": "moderate"
+      },
+      "learned": {
+        "area": "west",
+        "pricerange": "moderate"
+      },
+      "rows_gold": 1,
+      "rows_vote": 1,
+      "rows_learned": 3
+    },
+    {
+      "task_id": "SNG1070.json:attraction:4",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "area": "east",
+        "type": "entertainment"
+      },
+      "vote": {
+        "area": "east",
+        "name": "cherry hinton hall and grounds",
+        "type": "entertainment"
+      },
+      "learned": {
+        "area": "east",
+        "type": "entertainment"
+      },
+      "rows_gold": 2,
+      "rows_vote": 1,
+      "rows_learned": 2
+    },
+    {
+      "task_id": "MUL0527.json:attraction:4",
+      "domain": "attraction",
+      "win": true,
+      "gold": {
+        "type": "swimmingpool"
+      },
+      "vote": {
+        "name": "parkside pools",
+        "type": "swimmingpool"
+      },
+      "learned": {
+        "type": "swimmingpool"
+      },
+      "rows_gold": 4,
+      "rows_vote": 1,
+      "rows_learned": 4
+    }
+  ]
+}

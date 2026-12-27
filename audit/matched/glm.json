@@ -1,0 +1,36 @@
+{
+  "scope": "Original 17-feature scorer, GLM-4-32B-0414, SGD Dev. Descriptive only.",
+  "model": "THUDM/GLM-4-32B-0414",
+  "prediction_digest": "a4a2aa886dd926e130442cc804d6cb2189b959c5744ef806e09a04c6b861495a",
+  "revision_margin": 0.3,
+  "f1_em_percent": [
+    90.61309523809526,
+    70.5
+  ],
+  "counts": {
+    "tasks": 200,
+    "parse_failures": 3,
+    "parsed_records": 790,
+    "verified_records": 402,
+    "literal_additions": 7,
+    "calls_with_verified_records": 151,
+    "calls_with_defaults_added": 53,
+    "default_fields_added": 118,
+    "calls_changed_from_reference": 53,
+    "calls_changed_from_reader": 0,
+    "scored_fields": 696,
+    "calls_with_nonreference_present_alternative": 24,
+    "default_fields_removed": 118,
+    "fields_with_nonreference_present_alternative": 30,
+    "present_alternative_exceeds_reference": 0,
+    "present_alternative_meets_margin": 0
+  },
+  "rejections": {
+    "invalid_schema_value": 205,
+    "unsupported_normalization": 34,
+    "unknown_field_or_source": 26,
+    "value_not_in_quote": 83,
+    "quote_not_in_source": 24
+  },
+  "max_present_alternative_minus_reference": -0.4361313767447117
+}

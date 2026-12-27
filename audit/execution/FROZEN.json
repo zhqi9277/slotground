@@ -1,0 +1,98 @@
+{
+  "utc": "2026-12-24T11:10:09.181036+00:00",
+  "pin": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "git_blobs": {
+    "LICENSE": "112676056d81319c99d2ecac0ef8031acba32070",
+    "data/MultiWOZ_2.2/dev/dialogues_001.json": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+    "data/MultiWOZ_2.2/dev/dialogues_002.json": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+    "data/MultiWOZ_2.2/schema.json": "73776eb237d964f08dfc825a0239ce6d9856b80f",
+    "data/MultiWOZ_2.2/test/dialogues_001.json": "fd420005cc9dc259892f541b001d9d48608bd38d",
+    "data/MultiWOZ_2.2/test/dialogues_002.json": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+    "db/attraction-dbase.db": "d5d0279c1a0910150eb6abec53447230deb0d1fc",
+    "db/hotel-dbase.db": "f242381c00fcb3e34f1cc6dbac4d2dc7883b656e",
+    "db/restaurant-dbase.db": "63d0f3135c6db999a90d631a03b89e80e7ccd73c",
+    "db/train-dbase.db": "d96769edf1ba341069d86caaf5e28e87beaa1d45",
+    "utils/dbPointer.py": "6a1309c1c567a089fde36aa17c6f3e75de00da1a"
+  },
+  "sha256": {
+    "selection.py": "caf9a02f4cadbfdc9d0af8d6860cf416caf5f76266c3e089fea4861164ebb93b",
+    "rank.py": "57bd5b405b9f0106ab569a5b991017b627404b6df1ebe68a9365f649a8d01681",
+    "mw_models.py": "4ab0ecb410c394b41af8195b7da7342d94e7e52075a03a872888d03a87677ffd",
+    "multiwoz.py": "65c3ac87ffb186d4159aeaa2c8a4fe83ea70143ab48597ab86ff19a0bbbfac49",
+    "stats_paired.py": "d914022cc59d240662ade188fa66b6c0594277a71b2026234b9ae3bd200557d3",
+    "confirm.py": "7344a87ce223442b1e00e82321dce3666f7d8c9cae53a345d42bc5df2cfae369",
+    "mw-models.json": "8ea4ccde4769377fb6d3ffcce7cb3ca8ac08104b46f518e5d60dc124274aaccc",
+    "mw-dev.json": "0612389da5c85999b7617dc4fa036c5afe76b86ec50fa5298e2a9fed8f886aac",
+    "rank-models.json": "b38d081689434a0d09169180de14a08fb7fd0f887310a52a6361d526369cd797",
+    "rank-dev.json": "abec3895fb5a8c813a49c387d817df7cd86ec636dc972fe8450eddd907935526",
+    "scripts/learn_evidence_state_dev.py": "5e57d63afd68dec24f792be458f0653ea707ab8234a913a2a8d1e60ec860a2e2",
+    "scripts/recency_update_runtime.py": "5e4ed11c6b31c8e4d378a0e6d8b9e7695d413ac31e3b1c277b4094e57f0e3023",
+    "scripts/evaluate_state_mechanism_dev.py": "a496a834d0265f7805af139583e02579d7581d22127fab52d1afbca87c708637",
+    "src/slotground/grounding/evidence_state.py": "c9a2b09b165390de45a4001feb6e52c09aa647a1c8e5c79088ea08fcc17d838e",
+    "src/slotground/grounding/candidate_augmentation.py": "abaa0f11e1a45b81da0ebf06c28902e088c2c5e862297e04992084d147050966",
+    "src/slotground/baselines/priority_state.py": "86d44c503e4ac9d8be9bf3adcd4efda2175feaa6ee54d09bca5307579b249b66",
+    "src/slotground/eval/metrics.py": "f040904a08d158435a847bb48b6071d66f4a5199333fe853985d26d3a9d4ab47",
+    "original": "b61e7df63ab13d434574f71bd8cd9063ee2907205eda0bfb9ab58920c172d7f1",
+    "dev_sources": "6415776533810e5de9ec5b0746fdc4035fe4f541db28289396019aa33187515f",
+    "dev_inputs": "7036614d4e3fb6e0491cada6c6f1309163dbca4aa19d1eb61382f085e6e435bd",
+    "dev_labels": "7e6cebd563a00f3bd7496c6e5d5797c1bef2d51f4108c21dca2d8e24182b0360"
+  },
+  "primary": [
+    "rank_vote",
+    "pool_plurality",
+    "nonempty_equal"
+  ],
+  "secondary_holm": [
+    [
+      "rank_vote",
+      "pool_plurality",
+      "arg_f1"
+    ],
+    [
+      "rank_vote",
+      "pool_plurality",
+      "result_equal"
+    ],
+    [
+      "rank_vote",
+      "rank_text",
+      "nonempty_equal"
+    ],
+    [
+      "rank_vote",
+      "rank_probe",
+      "nonempty_equal"
+    ],
+    [
+      "rank_vote",
+      "fallback_user_link",
+      "nonempty_equal"
+    ],
+    [
+      "rank_text",
+      "user_attr_train",
+      "nonempty_equal"
+    ],
+    [
+      "context",
+      "user_attr_train",
+      "nonempty_equal"
+    ],
+    [
+      "v56_transfer",
+      "selective",
+      "nonempty_equal"
+    ]
+  ],
+  "estimand": "Query macro average of exact row-set equality among queries with nonempty reference. Score failures as zero. Two-sided alpha 0.05. One primary. Eight secondary p-values Holm adjusted together. Pointwise percentile intervals. Other summaries descriptive.",
+  "cohort": "Official MultiWOZ 2.2 test. Last qualifying find frame per dialogue and domain, with a nonwildcard constraint unchanged from the prior user state. Exclude malformed times and unresolved multivalues. No outcome-based task selection.",
+  "protocol": "Local pre-evaluation freeze. No public preregistration. dev-only fivefold dialogue grouping. A frozen deterministic lexical front end and given domains. Test labels only for automatic construction and scoring after prediction sealing.",
+  "cost": "Count distinct candidate calls per task, one read-only query per call. Reuse results in both rank_vote and pool_plurality. Exclude benchmark scoring and one-time schema/lexicon access. No LLM requests.",
+  "draws": 10000,
+  "seed": 20261224,
+  "unit": "whole dialogue for bootstrap and sign flip",
+  "python": "3.14.7",
+  "sqlite": "3.53.2",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1"
+}

@@ -1,0 +1,108 @@
+{
+  "status": "frozen_before_prediction_replay",
+  "method": {
+    "candidate_selection": "development-fitted logistic scorer with support recency",
+    "support_recency": "latest supporting turn normalized by full history length",
+    "normalization": "schema-directed, evidence-preserving surface conversion",
+    "revision_margin": 0.3,
+    "fitted_development_tasks": 207
+  },
+  "queue": {
+    "dataset": "official SGD Test",
+    "tasks": 1824,
+    "input_sha256": "8122c0e1b27096d2d03a1f17f1b00bdb9574ca9271d225c2a28f310190a6aa9f",
+    "source_generation_freeze_sha256": "baaeae4222405553413dcd977a099145e964938d951d88142b202f3e1d489642",
+    "source_generation_completion_sha256": "c923ac194c0db3dbd337a2848f044b004b79ec882c8a8e5f1b120a5a56df3533"
+  },
+  "cache_reuse": {
+    "reader_and_extractor_task_records": 1824,
+    "new_llm_calls": 0,
+    "request_identity": {
+      "reader": {
+        "generation": {
+          "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "revision": "",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking_control": {
+            "enable_thinking": false
+          },
+          "response_format": {
+            "type": "json_object"
+          },
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        },
+        "embedding": {
+          "model": "Pro/BAAI/bge-m3",
+          "revision": "",
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        }
+      },
+      "extractor": {
+        "generation": {
+          "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "revision": "",
+          "temperature": 0.0,
+          "max_tokens": 8192,
+          "thinking_control": {
+            "enable_thinking": false
+          },
+          "response_format": {
+            "type": "json_object"
+          },
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        },
+        "embedding": {
+          "model": "Pro/BAAI/bge-m3",
+          "revision": "",
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        }
+      },
+      "self_refiner": {
+        "generation": {
+          "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "revision": "",
+          "temperature": 0.0,
+          "max_tokens": 8192,
+          "thinking_control": {
+            "enable_thinking": false
+          },
+          "response_format": {
+            "type": "json_object"
+          },
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        },
+        "embedding": {
+          "model": "Pro/BAAI/bge-m3",
+          "revision": "",
+          "endpoint_sha256": "dcfb966d818ddf8f4d10f7397ce546e86d3fcb8afe26371506405f6978c6f661"
+        }
+      }
+    },
+    "prompt_sha256": {
+      "reader": "8c842da91d4f2b2c3f5398f56f8215467b681067ac54c94130beae51451baa94",
+      "extractor": "d4e9d1e48527e9b5044d590dba2a234db88c900e943f16ce304271ba7120a225",
+      "self_refinement": "414c5723ef0d26d17482751c173527a7422e76ca419d24625f71e527c8f744d3"
+    },
+    "provider_route": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "immutable_weights_snapshot_verified": false
+  },
+  "artifacts": {
+    "recency_model_sha256": "b61e7df63ab13d434574f71bd8cd9063ee2907205eda0bfb9ab58920c172d7f1",
+    "normalization_source_sha256": "abaa0f11e1a45b81da0ebf06c28902e088c2c5e862297e04992084d147050966",
+    "replay_source_sha256": "df97917301f5f4cda30c41d3c1e2f26ef5b0f849599c3946f75bf45275afa3e2"
+  },
+  "label_blind_prediction_replay": true
+}

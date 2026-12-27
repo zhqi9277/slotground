@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-24T11:12:31.190435+00:00",
+  "reason": "Construction stopped on 2 shared full texts and 3 matching visible inputs across dev/test despite disjoint IDs. No test predictions made. No test scores read.",
+  "rule": "Remove entire test dialogues matching dev IDs, normalized full dialogue text, or normalized visible given-tool inputs. For internal collisions keep lexicographically first eligible dialogue. Preserve the frozen scorer, hypotheses, thresholds, candidate construction and metrics.",
+  "sha256": "a9484ca010b652069483002fdd70c0e72d5a2dbe2d32f07af58f1eee85237a2b",
+  "original_freeze": "5ab61853ec2aba64a1273e9dd1c8a1f700d2caaf44cdb44c97ff3022acbfc0f0",
+  "raw_inputs": "41fbd14d14a9808c7d0f28bea54c15e1a8ea8ab0c4dfae7a03f0d814add602b2",
+  "raw_labels": "bde478336f21e6d266afaea34f5927d44b21ffc04b39fc2e60c70cd11aac35f8"
+}

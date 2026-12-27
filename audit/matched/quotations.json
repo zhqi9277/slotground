@@ -1,0 +1,208 @@
+{
+  "protocol": "Descriptive replay of 4 transfer settings. Re-anchor failed quotes only if case-insensitive matching with flexible whitespace identifies one nonempty source span. Keep all other checks. Gold is used for scoring and diagnostic counts only. No new tests.",
+  "results": {
+    "deepseek.mem2act.test": {
+      "f1_em_before_after": [
+        56.70172598711199,
+        42.96875,
+        56.70172598711199,
+        42.96875
+      ],
+      "observations": {
+        "accepted_unique": 799,
+        "additional_unique": 0,
+        "calls": 384,
+        "case_space_match": 0,
+        "changed_outputs": 0,
+        "duplicates": 0,
+        "empty_quote": 1,
+        "gold_agreement": 2,
+        "parse_failures": 1,
+        "parsed": 1053,
+        "quotes_reviewed": 7
+      },
+      "reasons": {
+        "invalid_schema_value": 27,
+        "quote_not_in_source": 7,
+        "unknown_field_or_source": 72,
+        "unsupported_normalization": 107,
+        "value_not_in_quote": 41
+      },
+      "standard_pipeline_field_changes": {
+        "normalization": {
+          "calls_changed": 1,
+          "replace": 1,
+          "replace_fixed": 1
+        },
+        "selection": {
+          "add": 6,
+          "add_fixed": 4,
+          "add_other": 2,
+          "calls_changed": 17,
+          "remove": 24,
+          "remove_lost": 22,
+          "remove_other": 2
+        }
+      }
+    },
+    "deepseek.sgd.confirmation": {
+      "f1_em_before_after": [
+        90.12976190476193,
+        69.0,
+        90.12976190476193,
+        69.0
+      ],
+      "observations": {
+        "accepted_unique": 791,
+        "additional_unique": 0,
+        "calls": 200,
+        "case_space_match": 0,
+        "changed_outputs": 0,
+        "duplicates": 1,
+        "gold_agreement": 2,
+        "parse_failures": 0,
+        "parsed": 895,
+        "quotes_reviewed": 2
+      },
+      "reasons": {
+        "invalid_schema_value": 3,
+        "quote_not_in_source": 2,
+        "unsupported_normalization": 92,
+        "value_not_in_quote": 6
+      },
+      "standard_pipeline_field_changes": {
+        "normalization": {
+          "calls_changed": 13,
+          "replace": 13,
+          "replace_fixed": 13
+        },
+        "selection": {
+          "add": 9,
+          "add_fixed": 9,
+          "calls_changed": 68,
+          "remove": 133,
+          "remove_fixed": 125,
+          "remove_lost": 1,
+          "remove_other": 7
+        }
+      }
+    },
+    "qwen32.mem2act.test": {
+      "f1_em_before_after": [
+        58.12801203426202,
+        43.75,
+        58.12801203426202,
+        43.75
+      ],
+      "observations": {
+        "accepted_unique": 587,
+        "additional_unique": 7,
+        "calls": 384,
+        "case_space_match": 14,
+        "changed_outputs": 0,
+        "duplicates": 40,
+        "gold_agreement": 43,
+        "parse_failures": 12,
+        "parsed": 3185,
+        "passes_and_matches_gold": 3,
+        "passes_other_checks": 7,
+        "quotes_reviewed": 224,
+        "unique_span": 14
+      },
+      "reasons": {
+        "invalid_schema_value": 1380,
+        "quote_not_in_source": 224,
+        "unknown_field_or_source": 575,
+        "unsupported_normalization": 84,
+        "value_not_in_quote": 295
+      },
+      "standard_pipeline_field_changes": {
+        "normalization": {
+          "calls_changed": 1,
+          "replace": 1,
+          "replace_fixed": 1
+        },
+        "selection": {
+          "add": 7,
+          "add_fixed": 4,
+          "add_other": 3,
+          "calls_changed": 13,
+          "remove": 10,
+          "remove_lost": 9,
+          "remove_other": 1
+        }
+      }
+    },
+    "qwen32.sgd.confirmation": {
+      "f1_em_before_after": [
+        81.75238095238095,
+        56.49999999999999,
+        81.75238095238095,
+        56.49999999999999
+      ],
+      "observations": {
+        "accepted_unique": 425,
+        "additional_unique": 4,
+        "calls": 200,
+        "case_space_match": 6,
+        "changed_outputs": 0,
+        "duplicates": 41,
+        "gold_agreement": 30,
+        "parse_failures": 8,
+        "parsed": 1281,
+        "passes_and_matches_gold": 2,
+        "passes_other_checks": 4,
+        "quotes_reviewed": 65,
+        "unique_span": 6
+      },
+      "reasons": {
+        "invalid_schema_value": 550,
+        "quote_not_in_source": 65,
+        "unknown_field_or_source": 2,
+        "unsupported_normalization": 52,
+        "value_not_in_quote": 146
+      },
+      "standard_pipeline_field_changes": {
+        "normalization": {
+          "calls_changed": 12,
+          "replace": 12,
+          "replace_fixed": 12
+        },
+        "selection": {
+          "add": 21,
+          "add_fixed": 18,
+          "add_other": 3,
+          "calls_changed": 89,
+          "remove": 135,
+          "remove_fixed": 109,
+          "remove_lost": 17,
+          "remove_other": 9
+        }
+      }
+    }
+  },
+  "totals": {
+    "observations": {
+      "accepted_unique": 2602,
+      "additional_unique": 11,
+      "calls": 1168,
+      "case_space_match": 20,
+      "duplicates": 82,
+      "empty_quote": 1,
+      "gold_agreement": 77,
+      "parse_failures": 21,
+      "parsed": 6414,
+      "passes_and_matches_gold": 5,
+      "passes_other_checks": 11,
+      "quotes_reviewed": 298,
+      "unique_span": 20
+    },
+    "reasons": {
+      "invalid_schema_value": 1960,
+      "quote_not_in_source": 298,
+      "unknown_field_or_source": 649,
+      "unsupported_normalization": 335,
+      "value_not_in_quote": 488
+    }
+  }
+}

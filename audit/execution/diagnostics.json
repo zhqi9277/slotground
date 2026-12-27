@@ -1,0 +1,676 @@
+{
+  "status": "post hoc, descriptive. No test refitting or model selection.",
+  "seal": "5f7460756e55440985c846e394f7d91ad7584fcdcd001a414f5037ccaaae2d88",
+  "counts": {
+    "all": {
+      "full": 996,
+      "vote": 961,
+      "text": 941,
+      "pointwise": 976,
+      "execution_block": 964,
+      "excluded": 953,
+      "n": 1370,
+      "probes": 8561,
+      "covered": 1213,
+      "seed_covered": 1080,
+      "arg_covered": 1094,
+      "arg_match": 735,
+      "selection_miss": 217,
+      "absent": 157,
+      "neither": 363,
+      "both": 950,
+      "wins": 46,
+      "losses": 11,
+      "different_results": 86,
+      "different_calls": 337,
+      "lost_empty": 18
+    },
+    "all_train": {
+      "full": 311,
+      "vote": 306,
+      "text": 306,
+      "pointwise": 309,
+      "execution_block": 310,
+      "excluded": 312,
+      "n": 416,
+      "probes": 2580,
+      "covered": 351,
+      "seed_covered": 327,
+      "arg_covered": 317,
+      "arg_match": 281,
+      "selection_miss": 40,
+      "absent": 65,
+      "neither": 105,
+      "both": 306,
+      "wins": 5,
+      "losses": 0,
+      "different_results": 9,
+      "different_calls": 20,
+      "lost_empty": 3
+    },
+    "nonempty": {
+      "full": 992,
+      "vote": 961,
+      "text": 937,
+      "pointwise": 972,
+      "execution_block": 963,
+      "excluded": 949,
+      "n": 1302,
+      "probes": 8061,
+      "covered": 1174,
+      "seed_covered": 1053,
+      "arg_covered": 1081,
+      "arg_match": 734,
+      "selection_miss": 182,
+      "absent": 128,
+      "neither": 299,
+      "both": 950,
+      "wins": 42,
+      "losses": 11,
+      "different_results": 81,
+      "different_calls": 315,
+      "lost_empty": 18
+    },
+    "train": {
+      "full": 311,
+      "vote": 306,
+      "text": 306,
+      "pointwise": 309,
+      "execution_block": 310,
+      "excluded": 312,
+      "n": 399,
+      "probes": 2429,
+      "covered": 334,
+      "seed_covered": 311,
+      "arg_covered": 307,
+      "arg_match": 281,
+      "selection_miss": 23,
+      "absent": 65,
+      "neither": 88,
+      "both": 306,
+      "wins": 5,
+      "losses": 0,
+      "different_results": 9,
+      "different_calls": 20,
+      "lost_empty": 3
+    },
+    "unique": {
+      "full": 699,
+      "vote": 691,
+      "text": 672,
+      "pointwise": 690,
+      "execution_block": 677,
+      "excluded": 674,
+      "n": 868,
+      "probes": 5816,
+      "covered": 821,
+      "seed_covered": 748,
+      "arg_covered": 768,
+      "arg_match": 480,
+      "selection_miss": 122,
+      "absent": 47,
+      "neither": 164,
+      "both": 686,
+      "wins": 13,
+      "losses": 5,
+      "different_results": 25,
+      "different_calls": 248,
+      "lost_empty": 1
+    },
+    "k5_8": {
+      "full": 592,
+      "vote": 578,
+      "text": 556,
+      "pointwise": 579,
+      "execution_block": 575,
+      "excluded": 573,
+      "n": 752,
+      "probes": 4592,
+      "covered": 704,
+      "seed_covered": 623,
+      "arg_covered": 653,
+      "arg_match": 426,
+      "selection_miss": 112,
+      "absent": 48,
+      "neither": 153,
+      "both": 571,
+      "wins": 21,
+      "losses": 7,
+      "different_results": 47,
+      "different_calls": 202,
+      "lost_empty": 14
+    },
+    "all_attraction": {
+      "full": 244,
+      "vote": 238,
+      "text": 233,
+      "pointwise": 240,
+      "execution_block": 233,
+      "excluded": 235,
+      "n": 345,
+      "probes": 2028,
+      "covered": 312,
+      "seed_covered": 285,
+      "arg_covered": 290,
+      "arg_match": 136,
+      "selection_miss": 68,
+      "absent": 33,
+      "neither": 98,
+      "both": 235,
+      "wins": 9,
+      "losses": 3,
+      "different_results": 20,
+      "different_calls": 147,
+      "lost_empty": 2
+    },
+    "attraction": {
+      "full": 244,
+      "vote": 238,
+      "text": 233,
+      "pointwise": 240,
+      "execution_block": 233,
+      "excluded": 235,
+      "n": 326,
+      "probes": 1907,
+      "covered": 305,
+      "seed_covered": 282,
+      "arg_covered": 290,
+      "arg_match": 136,
+      "selection_miss": 61,
+      "absent": 21,
+      "neither": 79,
+      "both": 235,
+      "wins": 9,
+      "losses": 3,
+      "different_results": 19,
+      "different_calls": 137,
+      "lost_empty": 2
+    },
+    "all_hotel": {
+      "full": 191,
+      "vote": 168,
+      "text": 155,
+      "pointwise": 177,
+      "execution_block": 173,
+      "excluded": 155,
+      "n": 295,
+      "probes": 2288,
+      "covered": 256,
+      "seed_covered": 188,
+      "arg_covered": 201,
+      "arg_match": 108,
+      "selection_miss": 65,
+      "absent": 39,
+      "neither": 101,
+      "both": 165,
+      "wins": 26,
+      "losses": 3,
+      "different_results": 43,
+      "different_calls": 104,
+      "lost_empty": 11
+    },
+    "hotel": {
+      "full": 187,
+      "vote": 168,
+      "text": 151,
+      "pointwise": 173,
+      "execution_block": 172,
+      "excluded": 151,
+      "n": 278,
+      "probes": 2155,
+      "covered": 245,
+      "seed_covered": 181,
+      "arg_covered": 198,
+      "arg_match": 107,
+      "selection_miss": 58,
+      "absent": 33,
+      "neither": 88,
+      "both": 165,
+      "wins": 22,
+      "losses": 3,
+      "different_results": 39,
+      "different_calls": 96,
+      "lost_empty": 11
+    },
+    "all_restaurant": {
+      "full": 250,
+      "vote": 249,
+      "text": 247,
+      "pointwise": 250,
+      "execution_block": 248,
+      "excluded": 251,
+      "n": 314,
+      "probes": 1665,
+      "covered": 294,
+      "seed_covered": 280,
+      "arg_covered": 286,
+      "arg_match": 210,
+      "selection_miss": 44,
+      "absent": 20,
+      "neither": 59,
+      "both": 244,
+      "wins": 6,
+      "losses": 5,
+      "different_results": 14,
+      "different_calls": 66,
+      "lost_empty": 2
+    },
+    "restaurant": {
+      "full": 250,
+      "vote": 249,
+      "text": 247,
+      "pointwise": 250,
+      "execution_block": 248,
+      "excluded": 251,
+      "n": 299,
+      "probes": 1570,
+      "covered": 290,
+      "seed_covered": 279,
+      "arg_covered": 286,
+      "arg_match": 210,
+      "selection_miss": 40,
+      "absent": 9,
+      "neither": 44,
+      "both": 244,
+      "wins": 6,
+      "losses": 5,
+      "different_results": 14,
+      "different_calls": 62,
+      "lost_empty": 2
+    },
+    "tied": {
+      "full": 293,
+      "vote": 270,
+      "text": 265,
+      "pointwise": 282,
+      "execution_block": 286,
+      "excluded": 275,
+      "n": 432,
+      "probes": 2229,
+      "covered": 353,
+      "seed_covered": 305,
+      "arg_covered": 313,
+      "arg_match": 254,
+      "selection_miss": 60,
+      "absent": 79,
+      "neither": 133,
+      "both": 264,
+      "wins": 29,
+      "losses": 6,
+      "different_results": 56,
+      "different_calls": 67,
+      "lost_empty": 15
+    },
+    "k9_plus": {
+      "full": 114,
+      "vote": 105,
+      "text": 104,
+      "pointwise": 109,
+      "execution_block": 104,
+      "excluded": 98,
+      "n": 186,
+      "probes": 2174,
+      "covered": 162,
+      "seed_covered": 137,
+      "arg_covered": 141,
+      "arg_match": 61,
+      "selection_miss": 48,
+      "absent": 24,
+      "neither": 70,
+      "both": 103,
+      "wins": 11,
+      "losses": 2,
+      "different_results": 20,
+      "different_calls": 94,
+      "lost_empty": 2
+    },
+    "k1_4": {
+      "full": 286,
+      "vote": 278,
+      "text": 277,
+      "pointwise": 284,
+      "execution_block": 284,
+      "excluded": 278,
+      "n": 364,
+      "probes": 1295,
+      "covered": 308,
+      "seed_covered": 293,
+      "arg_covered": 287,
+      "arg_match": 247,
+      "selection_miss": 22,
+      "absent": 56,
+      "neither": 76,
+      "both": 276,
+      "wins": 10,
+      "losses": 2,
+      "different_results": 14,
+      "different_calls": 19,
+      "lost_empty": 2
+    },
+    "empty": {
+      "full": 4,
+      "vote": 0,
+      "text": 4,
+      "pointwise": 4,
+      "execution_block": 1,
+      "excluded": 4,
+      "n": 68,
+      "probes": 500,
+      "covered": 39,
+      "seed_covered": 27,
+      "arg_covered": 13,
+      "arg_match": 1,
+      "selection_miss": 35,
+      "absent": 29,
+      "neither": 64,
+      "both": 0,
+      "wins": 4,
+      "losses": 0,
+      "different_results": 5,
+      "different_calls": 22,
+      "lost_empty": 0
+    },
+    "no_nonempty": {
+      "full": 0,
+      "vote": 0,
+      "text": 0,
+      "pointwise": 0,
+      "execution_block": 0,
+      "excluded": 0,
+      "n": 2,
+      "probes": 16,
+      "covered": 0,
+      "seed_covered": 0,
+      "arg_covered": 0,
+      "arg_match": 0,
+      "selection_miss": 0,
+      "absent": 2,
+      "neither": 2,
+      "both": 0,
+      "wins": 0,
+      "losses": 0,
+      "different_results": 0,
+      "different_calls": 0,
+      "lost_empty": 2
+    }
+  },
+  "probe_histogram": {
+    "1": 5,
+    "2": 31,
+    "3": 94,
+    "4": 245,
+    "5": 273,
+    "6": 255,
+    "7": 142,
+    "8": 118,
+    "9": 63,
+    "10": 45,
+    "11": 19,
+    "12": 29,
+    "13": 12,
+    "14": 10,
+    "15": 4,
+    "16": 7,
+    "17": 4,
+    "18": 2,
+    "19": 4,
+    "20": 2,
+    "22": 4,
+    "24": 1,
+    "25": 1
+  },
+  "argument_disparities": {
+    "extra": 103,
+    "omitted": 140,
+    "mixed": 15
+  },
+  "training_after_exclusion": {
+    "restaurant": {
+      "queries": 741,
+      "dialogues": 471,
+      "informative": 649
+    },
+    "attraction": {
+      "queries": 751,
+      "dialogues": 497,
+      "informative": 675
+    },
+    "hotel": {
+      "queries": 780,
+      "dialogues": 493,
+      "informative": 710
+    },
+    "train": {
+      "queries": 624,
+      "dialogues": 421,
+      "informative": 571
+    }
+  },
+  "cases": {
+    "SNG01884.json:hotel:2": {
+      "turns": [
+        [
+          "user",
+          "I am looking for a place to stay. The hotel should be in the east and should include free wifi"
+        ],
+        [
+          "system",
+          "Do you have a pricerange in mind?"
+        ],
+        [
+          "user",
+          "The rating should be 4 stars and I want free parking to be included."
+        ]
+      ],
+      "indices_zero_based": {
+        "full": 2,
+        "vote": 1,
+        "text": 0,
+        "pointwise": 0,
+        "execution_block": 3,
+        "excluded": 0
+      },
+      "calls": [
+        {
+          "area": "east",
+          "internet": "yes",
+          "parking": "yes",
+          "stars": "4",
+          "type": "hotel"
+        },
+        {
+          "internet": "yes",
+          "parking": "yes",
+          "stars": "4",
+          "type": "hotel"
+        },
+        {
+          "area": "east",
+          "internet": "yes",
+          "parking": "yes",
+          "stars": "4"
+        },
+        {
+          "area": "east",
+          "internet": "yes",
+          "parking": "yes",
+          "type": "hotel"
+        },
+        {
+          "area": "east",
+          "internet": "yes",
+          "stars": "4",
+          "type": "hotel"
+        },
+        {
+          "area": "east",
+          "parking": "yes",
+          "stars": "4",
+          "type": "hotel"
+        }
+      ],
+      "row_counts": [
+        0,
+        3,
+        5,
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        4.60002,
+        3.978497,
+        4.937157,
+        3.964998,
+        3.075334,
+        3.484722
+      ],
+      "text_local_pool": [
+        [
+          4.02531,
+          0.37052,
+          0.20419
+        ],
+        [
+          2.726581,
+          0.877393,
+          0.374523
+        ],
+        [
+          3.907148,
+          0.655486,
+          0.374523
+        ],
+        [
+          2.500623,
+          1.089852,
+          0.374523
+        ],
+        [
+          2.500623,
+          0.37052,
+          0.20419
+        ],
+        [
+          2.910012,
+          0.37052,
+          0.20419
+        ]
+      ]
+    },
+    "MUL2139.json:hotel:4": {
+      "turns": [
+        [
+          "user",
+          "I need to find a guesthouse in the north."
+        ],
+        [
+          "system",
+          "I have about 11 different options. Do you have a preference on price range?"
+        ],
+        [
+          "user",
+          "I would prefer that be expensive."
+        ],
+        [
+          "system",
+          "There are no expensive guesthouses however I do see moderate ones. Would you like to try one of those?"
+        ],
+        [
+          "user",
+          "Yes,but needs to be a 4 star in the north"
+        ]
+      ],
+      "indices_zero_based": {
+        "full": 0,
+        "vote": 2,
+        "text": 0,
+        "pointwise": 0,
+        "execution_block": 2,
+        "excluded": 0
+      },
+      "calls": [
+        {
+          "area": "north",
+          "pricerange": "expensive",
+          "stars": "4",
+          "type": "guesthouse"
+        },
+        {
+          "pricerange": "expensive",
+          "stars": "4",
+          "type": "guesthouse"
+        },
+        {
+          "area": "north",
+          "pricerange": "moderate",
+          "stars": "4",
+          "type": "guesthouse"
+        },
+        {
+          "area": "north",
+          "stars": "4",
+          "type": "guesthouse"
+        },
+        {
+          "area": "north",
+          "pricerange": "expensive",
+          "stars": "4"
+        },
+        {
+          "area": "north",
+          "pricerange": "expensive",
+          "type": "guesthouse"
+        }
+      ],
+      "row_counts": [
+        0,
+        0,
+        7,
+        8,
+        0,
+        0
+      ],
+      "scores": [
+        3.804527,
+        2.54076,
+        3.293726,
+        3.126265,
+        3.54772,
+        2.418484
+      ],
+      "text_local_pool": [
+        [
+          3.29788,
+          0.37052,
+          0.136127
+        ],
+        [
+          2.034113,
+          0.37052,
+          0.136127
+        ],
+        [
+          2.297608,
+          0.498041,
+          0.498077
+        ],
+        [
+          2.20718,
+          0.43358,
+          0.485505
+        ],
+        [
+          3.041073,
+          0.37052,
+          0.136127
+        ],
+        [
+          1.911837,
+          0.37052,
+          0.136127
+        ]
+      ]
+    }
+  }
+}
