@@ -17,3 +17,18 @@ python verify_results.py
 3. Exact counts for plurality strata (`unique`, `tied`, `no_nonempty`) and per-domain win/tie/loss totals in Figure 9 (`verification.json`).
 
 The frozen implementation scripts and trained weights referenced by `FROZEN.json` are included verbatim in [`../../scripts/execution/`](../../scripts/execution/) and [`../../models/`](../../models/).
+
+## Method & Artifact Key (Frozen Identifiers -> Paper Terminology)
+
+Because `FROZEN.json`, `RESULTS.json`, and `ties-legacy.json` are preserved verbatim to retain their SHA-256 chain, several internal keys appear in the JSON records:
+
+| Frozen Key / File | Meaning in Manuscript (Section VII / Table 6) |
+| --- | --- |
+| `rank_vote` | Full execution-aware whole-call ranker (173 features, including pool-agreement counts) |
+| `rank_probe` | Whole-call ranker without pool-agreement features (167 features) |
+| `rank_text` | Text-only whole-call ranker (142 dialogue-and-rule features; issues only 1 query) |
+| `pool_plurality` | Nonempty-result plurality voting baseline over the same probed candidate calls |
+| `fallback_user_link` / `user_attr_train` | Strongest deterministic seed rules in the 13-rule candidate generator |
+| `context` / `speaker` / `base` | MultiWOZ dev-fitted field-level scorer baselines (`models/mw-models.json`) |
+| `v56_transfer` | Direct transfer of the frozen 18-feature SGD/Mem2Act field scorer (`models/RECENCY_MODEL.json`) with default reference and $\delta=0.30$ |
+| `ties-legacy.json` | Post hoc sensitivity check substituting alternative deterministic tie-breakers for `pool_plurality` (Section VII-B) |

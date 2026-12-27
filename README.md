@@ -31,11 +31,12 @@ SlotGround studies when learning which tool arguments to revise from conversatio
 | `cohorts/` | Exact task and query ID lists for all 10 fitting, calibration, transfer, and test cohorts |
 | `audit/matched/` | Complete 73-contrast statistical audit (`paired_f1.csv`, `groups_*.csv`), diagnostics, and offline verification scripts |
 | `audit/execution/` | MultiWOZ 2.2 freeze/amendment manifests, `RESULTS.json`, `paired_queries.csv`, and offline verification script |
-| `scripts/` | Strict SGD Test cache-replay script, recency helper, and complete MultiWOZ 2.2 execution pipeline |
+| `scripts/` | Byte-identical frozen reference snapshots for the strict SGD Test cache replay and MultiWOZ 2.2 execution pipeline (matching `FROZEN.json` SHA-256 digests) |
+| `LICENSE` | MIT License for original SlotGround code and release files |
 
 ## Offline Verification (No API Calls or External Datasets Required)
 
-Python 3.10+ with `numpy` is sufficient to reproduce all reported paired statistics, confidence intervals, Holm-adjusted $p$-values, Figure 3 example scores, and MultiWOZ 2.2 execution contrasts directly from the included audit files:
+Python 3.10+ with `numpy` is sufficient to verify all reported paired statistics, confidence intervals, Holm-adjusted $p$-values, Figure 3 example scores, MultiWOZ 2.2 execution contrasts, and artifact SHA-256 digests directly from the included audit files (and to import and run the standalone `slotground` package):
 
 ```bash
 python -m pip install numpy pydantic scikit-learn jinja2
@@ -49,6 +50,11 @@ python audit/matched/verify_statistics.py
 # 3. Recompute MultiWOZ 2.2 primary + 8 secondary Holm tests and Figure 9 domain outcomes
 python audit/execution/verify_results.py
 ```
+
+### Standalone Package vs. Frozen Reference Snapshots
+
+- **Standalone runnable components:** `slotground/` (retrieval, candidate grounding, normalization, 18-feature recency scorer with deterministic tie-breaking and optional `enforce_required`, and matched rule baselines) and the three verification scripts under `audit/` run directly in a clean checkout with no external datasets or API calls.
+- **Frozen archival scripts (`scripts/`):** `scripts/replay_final_method_from_cached_generations.py` and `scripts/execution/*.py` are preserved **byte-for-byte** so their SHA-256 digests match `audit/matched/protocol/FROZEN.json` and `audit/execution/FROZEN.json`. Because they expect the full upstream dataset layout and original private LLM generation caches (which contain third-party dialogue text and are not redistributed here), they are provided for code inspection and cryptographic provenance verification rather than one-command live API replay.
 
 ## Datasets and Upstream Revisions
 
