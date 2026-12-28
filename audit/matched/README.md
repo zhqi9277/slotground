@@ -1,6 +1,6 @@
 # SlotGround matched comparison and statistical checks
 
-This supplement accompanies *SlotGround: Learning When to Revise Tool Arguments from Conversation History*. The manuscript uses the 18 active features of the recency-aware scorer and a fixed 0.3 revision margin. The 17-feature GLM analysis is a separate diagnostic of the earlier manuscript. All comparisons are exploratory. The evaluation data had informed earlier method development.
+This supplement accompanies *SlotGround: Reference-Regularized Tool-Argument Revision for Memory-Augmented LLM Agents*. The manuscript uses the 18 active features of the recency-aware scorer and a fixed 0.3 revision margin. The 17-feature GLM analysis is a separate diagnostic of the earlier manuscript. All comparisons are exploratory. The evaluation data had informed earlier method development.
 
 ## Independent checks using the distributed files
 

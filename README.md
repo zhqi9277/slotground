@@ -1,6 +1,6 @@
 # SlotGround
 
-Code, prompts, fitted weights, cohort identifiers, and offline statistical verification package for **SlotGround: Learning When to Revise Tool Arguments from Conversation History** (IEEE Access).
+Code, prompts, fitted weights, cohort identifiers, and offline statistical verification package for **SlotGround: Reference-Regularized Tool-Argument Revision for Memory-Augmented LLM Agents** (IEEE Access).
 
 ## Overview
 

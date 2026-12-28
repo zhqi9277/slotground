@@ -1,6 +1,6 @@
 # Cohort Task Identifiers
 
-This directory lists the exact task and query identifiers used across every evaluation, fitting, and calibration split in *SlotGround: Learning When to Revise Tool Arguments from Conversation History*. Raw dialogue text from third-party datasets is not redistributed; obtain the upstream datasets at their pinned revisions listed in the root `README.md`.
+This directory lists the exact task and query identifiers used across every evaluation, fitting, and calibration split in *SlotGround: Reference-Regularized Tool-Argument Revision for Memory-Augmented LLM Agents*. Raw dialogue text from third-party datasets is not redistributed; obtain the upstream datasets at their pinned revisions listed in the root `README.md`.
 
 | File | Count | Split & Role in Manuscript |
 | --- | ---: | --- |
