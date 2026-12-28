@@ -1,6 +1,6 @@
 # SlotGround
 
-Code, prompts, fitted weights, cohort identifiers, and offline statistical verification package for **SlotGround: Reference-Regularized Tool-Argument Revision for Memory-Augmented LLM Agents** (IEEE Access).
+Code, prompts, fitted weights, cohort identifiers, and offline statistical verification package for **SlotGround: Selective Argument State Revision for Memory-Augmented LLM Agents** (IEEE Access).
 
 ## Overview
 
